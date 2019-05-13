@@ -2,7 +2,7 @@
 
 Nuages is based on FeatherJS, so referring to the FeatherJS documentation is a good way to get started: https://docs.feathersjs.com/api/client.
 
-The Webterm client can also be used as an example.
+The example clients can also be used as an example.
 
 
 ### Objects
