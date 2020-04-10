@@ -61,7 +61,7 @@ The following additional endpoint can be used:
     "_id":"xqq5oU0lMOOTKAaMhro14FolxptVpAhY", // The Job ID
     "implantId":"9IEF644Nka5oT1oeAEE085yMKGut8y2y", // The Implant ID
     "timeout":1556122717740, // The timeout (implemented server side)
-    "fileUpload": true, // Informs the server that a file must be created to receive the ouptut of the job (Optional)
+    "fileUpload": false, // Informs the server that a file must be created to receive the output of the job (Optional)
     "chunkSize": 2400000, // If a file must be created, the size of the chunks of that file (Optional)
      fileName: "test.txt", // If a file must be created, the name of the file in the DB  (Optional)
     "payload": //The payload of the job, refer the implants API documentation for common payloads
