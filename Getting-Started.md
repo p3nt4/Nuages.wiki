@@ -9,6 +9,9 @@ The setup script should be sufficient to install the required dependencies and s
 ```
 bash setup.sh
 ```
+### Manual Installation
+The Nuages Server can run
+
 
 ### Installing MongoDB on Kali
 Installing Mongodb on Kali can be a pain. If the apt-get package does not work, the following steps can work:
@@ -16,5 +19,6 @@ Installing Mongodb on Kali can be a pain. If the apt-get package does not work, 
 wget https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-debian10-4.2.5.tgz
 tar -xzvf mongodb-linux-x86_64-debian10-4.2.5.tgz
 cd mongodb-linux-x86_64-debian10-4.2.5/bin
-./mongod
+mkdir /data/db
+./mongod --dbpath /data/db --logpath /var/log/mongodb/mongod.log
 ```
