@@ -10,7 +10,17 @@ The setup script should be sufficient to install the required dependencies and s
 bash setup.sh
 ```
 ### Manual Installation
-The Nuages Server can run
+The Nuages Server can run on any host that supports NodeJS (Windows/Linux/Mac). 
+Once node is installed the following steps can install Nuages manually.
+
+```
+# Install dependencies
+npm install
+# Setup Nuages
+node setup.js
+# Start Nuages
+node src/
+```
 
 
 ### Installing MongoDB on Kali
