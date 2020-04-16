@@ -30,5 +30,7 @@ wget https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-debian10-4.2.5.tgz
 tar -xzvf mongodb-linux-x86_64-debian10-4.2.5.tgz
 cd mongodb-linux-x86_64-debian10-4.2.5/bin
 mkdir /data/db
+
+# This command starts the Mongo server and must be run before running Nuages
 ./mongod --dbpath /data/db --logpath /var/log/mongodb/mongod.log
 ```
