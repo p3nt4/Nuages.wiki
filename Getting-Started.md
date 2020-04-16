@@ -10,7 +10,7 @@ The setup script should be sufficient to install the required dependencies and s
 bash setup.sh
 ```
 
-## Installing MongoDB on kali
+### Installing MongoDB on kali
 Installing Mongodb on Kali can be a pain. If the apt-get package does not work, the following steps can work:
 ```
 wget https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-debian10-4.2.5.tgz
