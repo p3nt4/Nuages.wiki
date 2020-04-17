@@ -135,7 +135,7 @@ The following job payloads are currently defined
 Payload:
 ```
 {
-  "type":"Command", 
+  "type":"command", 
   "options":{
     "path":".", // The path to execute the command in (Optional)
     "cmd":"hostname" // The command
@@ -160,7 +160,7 @@ Jobresult:
 Payload:
 ```
 {
-  "type":"Exit", 
+  "type":"exit", 
   "options":{}
 }
 ```
@@ -181,7 +181,7 @@ Jobresult:
 Payload:
 ```
 {
-  "type":"Configure",
+  "type":"configure",
   "options":{
     "config":{"sleep":"5"} // An object containing the configuration items to modify
   }
@@ -204,9 +204,10 @@ Jobresult:
 Payload:
 ```
 {
-  "type":"Download",
+  "type":"download",
   "options":{
     "file":"calc.bat", // The absolute or relative path where to download the file
+    "filename":"calc.bat", // The original filename of the file, used if "file" is a directory
     "file_id":"MYV7fuK6o4seL45Zb0IKlzKgD9WBbhSv", // The file ID
     "length":20, // The size of the file (encoded as base64) in bytes
     "chunkSize":2400000, // The size of the chunks
@@ -232,7 +233,7 @@ Jobresult:
 Payload:
 ```
 {
-  "type":"Upload",
+  "type":"upload",
   "options":{
     "file":"calc.bat", // The absolute or relative path of the file to upload
     "chunkSize":2400000, // The size of the chunks
@@ -250,5 +251,29 @@ Jobresult:
   "result": "C:\\Temp\\calc.bat", // The path of the uploaded file
   "jobId": "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB",
   "data": "U3RhcnQgY2FsYy5leGU=" // The base64 content of the current chunk
+}
+```
+
+### CD
+
+Payload:
+```
+{
+  "type":"cd",
+  "options":{
+    "dir":"Temp", // The absolute or relative path of the directory to CD into
+    "path":"C:\\" // The path where to execute the Download (if the dir option is a relative path)
+  }
+}
+```
+
+Jobresult:
+```
+{
+  "n": 0,
+  "moreData": false,
+  "error": false,
+  "result": "C:\\Temp", // The new directory
+  "jobId": "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB"
 }
 ```
