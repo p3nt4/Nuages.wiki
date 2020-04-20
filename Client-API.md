@@ -201,6 +201,18 @@ Refer to the GridFS documentation for additional information
    lastUpdated: 1587404142529 
 }
 ```
+
+#### Pipes
+```
+{  
+        id: 'btSU37icUh6KgitvxdvlnBvGgioUKHgx', // Dont ask...
+       _id: 'btSU37icUh6KgitvxdvlnBvGgioUKHgx',
+       implantId: 'vzu1SgOdpo80gWAsx8V1rOTevC9vI7IM',
+       type: 'interactive',
+       target: 'cmd.exe',
+       bufferSize: 4096  
+}
+```
 ### Additional endpoint examples
 
 #### DELETE /fs
