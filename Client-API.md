@@ -30,7 +30,7 @@ The following additional endpoint can be used:
 | /fs | PATCH | Used to update a file object once all the chunks have been uploaded
 | /modules/load | POST | Used to load a module into the database
 | /handlers/load | POST | Used to load a handlers into the database
-| /listeners/startstop | POST | Used to load a handlers into the database
+| /listeners/startstop | POST | Used to stop or start listeners
 | /pipes/io | POST | Used to communicate with a pipe
 
 ### Object examples
