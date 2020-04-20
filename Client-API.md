@@ -132,6 +132,17 @@ Refer to the GridFS documentation for additional information
 }
 ```
 
+#### Handlers
+```
+{
+  _id: ""
+   name: "external/http/aes256_py"
+   options: {python: {…}, port: {…}, key: {…}, uri: {…}, directory: {…}} //options, see modules for example
+   description: "HTTP handler using AES256 encryption" // Description
+   external: true //The handler requires the creation of an external process
+}
+```
+
 #### Module Runs
 ```
 {  
@@ -174,6 +185,22 @@ Refer to the GridFS documentation for additional information
 }
 ```
 
+#### Listeners
+```
+{  
+   _id: "UQVHUz1RET2fBY52RHRplCcBkW3DuYAC"
+   createdAt: 1587402009441
+   log: (14) [{…}] // Log entries, see module runs for example
+   handlerName: "external/http/aes256_py"
+   creator: "user" // Listener creator
+   options: {python: {…}, port: {…}, key: {…}, uri: {…}, directory: {…}} // Options, see modules run for examples
+   handlerId: "5e9dd5082c19333adccab961"
+   runStatus: 3 // Status 1 = Submitted, 2 = Stopped, 3 = Running, 4 = Failed
+   external: true // If this required the creation of an external process
+   pid: 9856 // The PID of the external process if needed
+   lastUpdated: 1587404142529 
+}
+```
 ### Additional endpoint examples
 
 #### DELETE /fs
