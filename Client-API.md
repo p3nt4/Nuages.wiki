@@ -208,3 +208,27 @@ Refer to the GridFS documentation for additional information
 }
 ```
 
+#### POST /listeners/startstop
+
+```
+{
+  "wantedStatus": 2 // 2 for Stopped, 3 for Start
+  "id" : "9IEF644Nka5oT1oeAEE085yMKGut8y2y" // The id of the listener
+}
+```
+
+#### POST /pipes/io
+
+```
+{
+  "in": "" // Data, base64 encoded
+  "pipe_id" : "9IEF644Nka5oT1oeAEE085yMKGut8y2y" // The id of the pipe
+}
+```
+Response:
+```
+{
+  "out": "" // Data, base64 encoded
+}
+```
+
