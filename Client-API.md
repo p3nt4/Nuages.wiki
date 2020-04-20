@@ -199,3 +199,12 @@ Refer to the GridFS documentation for additional information
   "modulePath": "windows/admin/download_and_run" // The path of the module to load
 }
 ```
+
+#### POST /handlers/load
+
+```
+{
+  "handlerPath": "external/http/aes256_py" // The path of the handler to load
+}
+```
+
