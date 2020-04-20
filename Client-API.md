@@ -16,7 +16,10 @@ The following RESTful objects can be accessed using the API:
 | Chunks  | /fs/chunks | The GridFS chunks stored on the Nuages server | Chunks can be created but cannot be modified by the user
 | Modules  | /modules | The modules loaded by the server | Modules can be created but cannot be modified by the user
 | Module runs  | /modules/runs | Used to track a module run | Modules runs can be created but cannot be modified by the user
+| Handlers| /modules | The handlers loaded by the server | Handlers can be created but cannot be modified by the user
+| Listeners  | /listeners | The active handler instances | Listeners can be created but cannot be modified by the user
 | Users  | /users | The Nuages users | Multi user support will be added in the future, additional users cannot be created yet
+| Pipes | /pipes | Duplex pipes used for interactive channels or tunneling | Pipes can be created and deleted
 
 ### Additional Endpoints
 The following additional endpoint can be used:
