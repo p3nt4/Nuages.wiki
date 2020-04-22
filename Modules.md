@@ -1,12 +1,14 @@
-## Modules
+# Modules
 
-Modules are server side scripts that can be run with options. They can interract with implant but dont necessarly have to.
+Modules are server side scripts that can be run with options. They can interact with implant but dont necesarily have to.
+## Using Modules
+![](https://user-images.githubusercontent.com/19682240/80044566-e9e02180-84d2-11ea-86e3-79e1f7803083.png)
 
+## Writing Modules
 Modules must at least implement the following functions:
  * exports.load = function (app) {}
  * exports.run = async function (app, run) {}
- 
- 
+  
  ### Load
 
 This function is called when the module is loaded, it returns the module object to be stored in the database. It takes the featherjs app as an argument so the module configuration can be adapted if needed. 
