@@ -151,7 +151,7 @@ Jobresult:
 }
 ```
 
-### socks
+### Socks
 
 Payload:
 ```javascript
@@ -174,7 +174,7 @@ Jobresult:
 }
 ```
 
-### tcp_fwd
+### TCP Forwarding
 
 Payload:
 ```javascript
@@ -199,7 +199,7 @@ Jobresult:
 }
 ```
 
-### posh_in_mem
+### Powershell Execution
 
 Payload:
 ```javascript
@@ -226,7 +226,7 @@ Jobresult:
 }
 ```
 
-### reflected_assembly
+### Reflected Assembly Execution
 
 Payload:
 ```javascript
@@ -238,7 +238,7 @@ Payload:
         chunkSize: file.chunkSize, 
         class:  SharpSploit.Enumeration.Keylogger // The class to run
         method: StartKeylogger // The method to run
-        arguments: [int] 25 // Argumentlist in format: MyString,[bool]true,[int]21
+        arguments: [int]25 // Argumentlist in format: MyString,[bool]true,[int]21
     }
 }
 ```
