@@ -198,3 +198,30 @@ Jobresult:
   "jobId": "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB"
 }
 ```
+
+### posh_in_mem
+
+Payload:
+```javascript
+{
+    type:"posh_in_mem", 
+    options:{
+        file_id: "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB", // The ID of the powershell script to execute
+        length: "12345", 
+        chunkSize: file.chunkSize, 
+        command: run.options.command.value // A command to add at the end of the script
+    }
+}
+```
+
+Jobresult:
+```javascript
+{
+  "n": 0,
+  "moreData": false,
+  "error": false,
+  "result": "John-PC\r\n", // The stdout and stderr of the command
+  "jobId": "hYSVr8AR240BQ86OcWQ8jGkgi2Ix2oBU",
+  "data": ""
+}
+```
