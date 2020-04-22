@@ -37,7 +37,7 @@ The following additional endpoint can be used:
 
 #### Implants
 
-```
+```javascript
 {
   "_id": "9IEF644Nka5oT1oeAEE085yMKGut8y2y", // The id of the implant
   "createdAt":1556122589365, // The creation time of the implant
@@ -62,7 +62,7 @@ The following additional endpoint can be used:
 
 #### Jobs
 
-```
+```javascript
 {
     "_id":"xqq5oU0lMOOTKAaMhro14FolxptVpAhY", // The Job ID
     "implantId":"9IEF644Nka5oT1oeAEE085yMKGut8y2y", // The Implant ID
@@ -85,7 +85,7 @@ The following additional endpoint can be used:
 
 #### Files
 Refer to the GridFS documentation for additional information
-```
+```javascript
 {
   "_id" : "RqNIUE93b9X6QynUezjpIwETArSDTyLW", // The file ID
   "metadata" : 
@@ -103,7 +103,7 @@ Refer to the GridFS documentation for additional information
 #### Chunks
 Refer to the GridFS documentation for additional information
 
-```
+```javascript
 { 
   "_id" : "5cc0c20a029fee19ef7724e3", // The file ID
   "files_id" : "RqNIUE93b9X6QynUezjpIwETArSDTyLW", // The file the chunk is part of
@@ -113,7 +113,7 @@ Refer to the GridFS documentation for additional information
 ```
 
 #### Modules
-```
+```javascript
 {
   "_id": "5cc0bee3a2902a19bc6c69c6", // The module ID
   "name": "windows/admin/download_and_run",  // The module name
@@ -133,7 +133,7 @@ Refer to the GridFS documentation for additional information
 ```
 
 #### Handlers
-```
+```javascript
 {
   _id: ""
    name: "external/http/aes256_py"
@@ -144,18 +144,11 @@ Refer to the GridFS documentation for additional information
 ```
 
 #### Module Runs
-```
+```javascript
 {  
    "_id":"06jJkWYJCrGIelFI3x1OYM8G3w0BGtRi", // The run ID
    "createdAt":1556134947236, // The creation time
    "lastUpdated":1556134947282, // The last update time
-   "log":[  // An array containing log entries, to communicated with the client
-      {  
-         "type":1, // The entry type (0: Info, 1: Error, 2: Success)
-         "message":"Cannot read property 'value' of undefined", // The entry message
-         "time":1556134947281 // The entry time
-      }
-   ],
    "moduleName":"windows/admin/download_and_run", // The module being run
    "creator":"user", // The creator of the run
    "options":{  // The options of the run
@@ -186,11 +179,10 @@ Refer to the GridFS documentation for additional information
 ```
 
 #### Listeners
-```
+```javascript
 {  
    _id: "UQVHUz1RET2fBY52RHRplCcBkW3DuYAC"
    createdAt: 1587402009441
-   log: (14) [{…}] // Log entries, see module runs for example
    handlerName: "external/http/aes256_py"
    creator: "user" // Listener creator
    options: {python: {…}, port: {…}, key: {…}, uri: {…}, directory: {…}} // Options, see modules run for examples
@@ -203,7 +195,7 @@ Refer to the GridFS documentation for additional information
 ```
 
 #### Pipes
-```
+```javascript
 {  
         id: 'btSU37icUh6KgitvxdvlnBvGgioUKHgx', // Dont ask...
        _id: 'btSU37icUh6KgitvxdvlnBvGgioUKHgx',
@@ -217,7 +209,7 @@ Refer to the GridFS documentation for additional information
 
 #### DELETE /fs
 
-```
+```javascript
 {
   "_id": "9IEF644Nka5oT1oeAEE085yMKGut8y2y", // The id of the file
 }
@@ -225,7 +217,7 @@ Refer to the GridFS documentation for additional information
 
 #### PATCH /fs
 
-```
+```javascript
 {
   "id": "9IEF644Nka5oT1oeAEE085yMKGut8y2y", // The id of the file
   data: {} // Data is not actually needed
@@ -234,7 +226,7 @@ Refer to the GridFS documentation for additional information
 
 #### POST /modules/load
 
-```
+```javascript
 {
   "modulePath": "windows/admin/download_and_run" // The path of the module to load
 }
@@ -242,15 +234,14 @@ Refer to the GridFS documentation for additional information
 
 #### POST /handlers/load
 
-```
+```javascript
 {
   "handlerPath": "external/http/aes256_py" // The path of the handler to load
 }
 ```
 
 #### POST /listeners/startstop
-
-```
+```javascript
 {
   "wantedStatus": 2 // 2 for Stopped, 3 for Start
   "id" : "9IEF644Nka5oT1oeAEE085yMKGut8y2y" // The id of the listener
@@ -258,15 +249,14 @@ Refer to the GridFS documentation for additional information
 ```
 
 #### POST /pipes/io
-
-```
+```javascript
 {
   "in": "" // Data, base64 encoded
   "pipe_id" : "9IEF644Nka5oT1oeAEE085yMKGut8y2y" // The id of the pipe
 }
 ```
 Response:
-```
+```javascript
 {
   "out": "" // Data, base64 encoded
 }
