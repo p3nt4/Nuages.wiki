@@ -1,7 +1,7 @@
 ## Job payloads
 Job payloads are in the format {Type: "", Options: {}} and can be implemented in anyway desired, although using standardized payloads will enable more compatibility for modules and clients down the road.
 
-The following job payloads are currently defined
+The following job payloads are currently defined:
 
 ### Command
 
@@ -147,6 +147,54 @@ Jobresult:
   "moreData": false,
   "error": false,
   "result": "C:\\Temp", // The new directory
+  "jobId": "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB"
+}
+```
+
+### socks
+
+Payload:
+```javascript
+{
+  "type":"socks",
+  "options":{
+    "pipe_id":"9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB", // The pipe the socks proxy needs to connect to
+  }
+}
+```
+
+Jobresult:
+```javascript
+{
+  "n": 0,
+  "moreData": false,
+  "error": false,
+  "result": "", // The new directory
+  "jobId": "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB"
+}
+```
+
+### tcp_fwd
+
+Payload:
+```javascript
+{
+  "type":"tcp_fwd",
+  "options":{
+    "pipe_id":"9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB", // The pipe the tcp stream needs to be connected to
+    "host": www.google.com,
+    "port": 443
+  }
+}
+```
+
+Jobresult:
+```javascript
+{
+  "n": 0,
+  "moreData": false,
+  "error": false,
+  "result": "", // The new directory
   "jobId": "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB"
 }
 ```
