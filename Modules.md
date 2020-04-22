@@ -11,7 +11,7 @@ Modules must at least implement the following functions:
 
 This function is called when the module is loaded, it returns the module object to be stored in the database. It takes the featherjs app as an argument so the module configuration can be adapted if needed. 
 
-```
+```javascript
 exports.load = function (app) {
     var module = {
         name: "windows/admin/download_and_run",
@@ -51,13 +51,12 @@ exports.load = function (app) {
  
  This function is called when the module is run. It takes the feathersjs app as an argument as well as the current run object of the module. The run object can be used to store variabled accross callbacks.
  
- ```
+ ```javascript
  exports.run = async function (app, run) {
     var file = await app.service("/fs/files").get(run.options.file.value).catch(() => {});
     if (!file){
         moduleHelper.logError(run, "File not found");
         moduleHelper.fail(run);
-        moduleHelper.patch(app,run);
         return;
     }
 
@@ -66,24 +65,19 @@ exports.load = function (app) {
     if(!job){
         moduleHelper.logError(run, "Error Creating Download Job");
         moduleHelper.fail(run);
-        moduleHelper.patch(app,run);
         return;
     }
     moduleHelper.logInfo(run, "Requested the download of: " + file.filename);
     moduleHelper.inProgress(run);
-    moduleHelper.patch(app,run);
 };
  ```
  
  ### Module Helper
  
- The module helper is an object that aims at faciliatating the devlopment of modules by wrapping api calls into simpler function.
+ The module helper is an object that aims at facilitating the development of modules by wrapping api calls into simpler function.
  
- ```
+ ```javascript
  const moduleHelper = require("../../../src/moduleHelper");
-
-// This function updates the current Run, it should be called after the run is changed otherwise changes wont be saved.
-moduleHelper.patch(app, run);
 
 // This function ads an [Info] event to the log
 moduleHelper.logInfo(run, message);
@@ -94,16 +88,16 @@ moduleHelper.logSuccess(run, message);
 // This function ads an [Error] event to the log
 moduleHelper.logError(run, message);
 
-// This function fails the run
+// This function fails the run and saves the changes
 moduleHelper.fail(run) {};
 
-// This function marks the run as succeeded
+// This function marks the run as succeeded and saves the changes
 moduleHelper.success(run) {};
 
-// This function marks the run as in progrss
+// This function marks the run as in progress and saves the changes
 moduleHelper.inProgress(run) {};
 
-// This function creates a job for the module, callback should be a module function executed once the job is completed, paylaod is the job payload.
+// This function creates a job for the module, callback should be a module function executed once the job is completed, payload is the job payload.
 moduleHelper.createJob(app, run, callback, payload) {}
 
  ```
@@ -112,7 +106,7 @@ moduleHelper.createJob(app, run, callback, payload) {}
   
   Callbacks are functions that are executed once a job is completed, they take the feathersjs application, the current run, and the job as an argument. 
   
-  ```
+  ```javascript
  // Callbacks than can be executed once jobs are completed
  
 exports.afterDownload = async function (app, run, job) {
@@ -120,7 +114,6 @@ exports.afterDownload = async function (app, run, job) {
     if(job.jobStatus == 4 ){
         moduleHelper.logError(run, "Error during download: " + job.result);
         moduleHelper.fail(run);
-        moduleHelper.patch(app,run);
         return;
     }
     // We can add variables to the run
@@ -130,10 +123,11 @@ exports.afterDownload = async function (app, run, job) {
     if(!job2){
         moduleHelper.logError(run, "Error Creating Command Job");
         moduleHelper.fail(run);
-        moduleHelper.patch(app,run);
         return;
     }
     moduleHelper.logSuccess(run, "Download succeeded, executing: " + job.result + " " + run.options.arguments.value);
-    moduleHelper.patch(app,run);
+    
+    // We need this to save the variable to the run
+    moduleHelper.isRunning(app,run);
 };
   ```
