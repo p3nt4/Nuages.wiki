@@ -278,3 +278,20 @@ Jobresult:
   "jobId": "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB"
 }
 ```
+
+#### POST /implants/io
+```javascript
+{
+  "in": "", // Data, base64 encoded
+  "maxSize": 0, // A maximum of bytes to read from the pipe
+  "pipe_id" : "9IEF644Nka5oT1oeAEE085yMKGut8y2y" // The id of the pipe
+}
+```
+Response:
+```javascript
+{
+  "out": "" // Data, base64 encoded
+}
+```
+
+
