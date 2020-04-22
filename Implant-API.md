@@ -6,11 +6,12 @@
 | /implant/heartbeat | POST  | Signal that the implant is still alive and obtain jobs|
 | /implant/jobresult | POST  | Submit the results of a completed job |
 | /implant/chunks | POST  | Obtain a file chunk for file downloads |
+| /implant/io | POST  | Communicate with channels/pipes |
 
 ### /implant/register
 
 Request:
-```
+```javascript
 {
   "hostname": "John-PC", // The hostname of the implant
   "username": "John", // The Username of the implant
@@ -32,7 +33,7 @@ Request:
 ```
 
 Response:
-```
+```javascript
 {
   "_id":"9IEF644Nka5oT1oeAEE085yMKGut8y2y", //The ID of the implant
   "createdAt":1556122589365,
@@ -58,7 +59,7 @@ Response:
 ### /implant/heartbeat
 
 Request:
-```
+```javascript
 {
   "id": "9IEF644Nka5oT1oeAEE085yMKGut8y2y" // The ID of the implant
 }
@@ -66,7 +67,7 @@ Request:
 ```
 
 Response:
-```
+```javascript
 {
   "data":[ //The list of jobs
     {
@@ -90,7 +91,7 @@ Response:
 ### /implant/jobresult
 
 Request:
-```
+```javascript
 {
   "n": 0, // If the result needs to be chunked, the number of the current chunk
   "moreData": false, // If this is the last chunk
@@ -102,14 +103,14 @@ Request:
 ```
 
 Response:
-```
+```javascript
 {}
 ```
 
 ### /implant/chunks
 
 Request:
-```
+```javascript
 {
   "n": 0, // The number of the current chunk
   "file_id": "cm7G6mSSP6CK8yCNtRxXB7H4QHoG3S7Q" // The file ID
@@ -117,7 +118,7 @@ Request:
 ```
 
 Response:
-```
+```javascript
 {
   "_id":"5cc08c37e921cc18c011d6f2", // The chunk ID (not used)
   "files_id":"cm7G6mSSP6CK8yCNtRxXB7H4QHoG3S7Q", // The chunk ID (not used)
@@ -133,7 +134,7 @@ The following job payloads are currently defined
 ### Command
 
 Payload:
-```
+```javascript
 {
   "type":"command", 
   "options":{
@@ -144,7 +145,7 @@ Payload:
 ```
 
 Jobresult:
-```
+```javascript
 {
   "n": 0,
   "moreData": false,
@@ -158,7 +159,7 @@ Jobresult:
 ### Exit
 
 Payload:
-```
+```javascript
 {
   "type":"exit", 
   "options":{}
@@ -166,7 +167,7 @@ Payload:
 ```
 
 Jobresult:
-```
+```javascript
 {
   "n": 0,
   "moreData": false,
@@ -179,7 +180,7 @@ Jobresult:
 ### Configure
 
 Payload:
-```
+```javascript
 {
   "type":"configure",
   "options":{
@@ -189,7 +190,7 @@ Payload:
 ```
 
 Jobresult:
-```
+```javascript
 {
   "n": 0,
   "moreData": false,
@@ -202,7 +203,7 @@ Jobresult:
 ### Download
 
 Payload:
-```
+```javascript
 {
   "type":"download",
   "options":{
@@ -217,7 +218,7 @@ Payload:
 ```
 
 Jobresult:
-```
+```javascript
 {
   "n": 0,
   "moreData": false,
@@ -231,7 +232,7 @@ Jobresult:
 ### Upload
 
 Payload:
-```
+```javascript
 {
   "type":"upload",
   "options":{
@@ -243,7 +244,7 @@ Payload:
 ```
 
 Jobresult:
-```
+```javascript
 {
   "n": 0,
   "moreData": false,
@@ -257,7 +258,7 @@ Jobresult:
 ### CD
 
 Payload:
-```
+```javascript
 {
   "type":"cd",
   "options":{
@@ -268,7 +269,7 @@ Payload:
 ```
 
 Jobresult:
-```
+```javascript
 {
   "n": 0,
   "moreData": false,
