@@ -1,6 +1,8 @@
  ## Nuages_WebCli
 An in browser version of Nuages_Cli 
 
+**WARNING: This client is no longer maintained**
+
  ## Setup
  To use this client, put the directory in the public/ folder of the server and access it through http(s).
  
