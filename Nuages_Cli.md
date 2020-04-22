@@ -25,7 +25,7 @@ or
  !implants <id> del                         - Delete an implant
  !implants <id> kill                        - Kill an implant
  !implants <id> config                      - Get the configuration from the implant
- !implants <id> config <option> <value> - Reconfigure the implant
+ !implants <id> config <option> <value>     - Reconfigure the implant
  !implants all [Command..]                  - Apply the command to all implants
  !implant [Command..]                       - Apply the command to the current implant
  !shell <implant>                           - Start interracting with an implant
