@@ -33,7 +33,7 @@ or
  !get <path>                                - Start an upload job on the current implant
  cd <path>                                  - Change path on the current implant
  !interact [program]                        - Start an interactive channel
- !channels                                  - List interactive channels
+ !channels                                  - List channels
  !channels <id>                             - Show channel details
  !channels <id> interact                    - Interact with channel
  !channels <id> del                         - Delete channel
