@@ -13,13 +13,15 @@ The following RESTful objects can be accessed using the API:
 | Implants  | /implants | The implants managed by the Nuages instance | N/A
 | Jobs  | /jobs | The jobs assigned to implants | Jobs can be created but cannot be modified by the user
 | Files  | /fs/files | The GridFS files stored on the Nuages server | Files can be created but cannot be modified by the user, they must be removed through the /fs service
-| Chunks  | /fs/chunks | The GridFS chunks stored on the Nuages server | Chunks can be created but cannot be modified by the user
+| Chunks  | /fs/chunks | The GridFS chunks stored on the Nuages server | Chunks can be created and deleted by the user
 | Modules  | /modules | The modules loaded by the server | Modules can be created but cannot be modified by the user
 | Module runs  | /modules/runs | Used to track a module run | Modules runs can be created but cannot be modified by the user
-| Handlers| /modules | The handlers loaded by the server | Handlers can be created but cannot be modified by the user
+| Handlers| /modules | The handlers loaded by the server | Handlers can be created and deleted
 | Listeners  | /listeners | The active handler instances | Listeners can be created but cannot be modified by the user
 | Users  | /users | The Nuages users | Multi user support will be added in the future, additional users cannot be created yet
 | Pipes | /pipes | Duplex pipes used for interactive channels or tunneling | Pipes can be created and deleted
+| Tunnels | /tunnels| Tunnels are ports listening on the server, on connections they will create a pipe and a job for a handler to communicate with that pipe | Pipes can be created and deleted
+| Logs| /logs | Logs for different modules/listeners to communicate with the client
 
 ### Additional Endpoints
 The following additional endpoint can be used:
