@@ -18,8 +18,8 @@ The following RESTful objects can be accessed using the API:
 | Handlers| /modules | The handlers loaded by the server | Handlers can be created and deleted
 | Listeners  | /listeners | The active handler instances | Listeners can be created but cannot be modified by the user
 | Users  | /users | The Nuages users | Multi user support will be added in the future, additional users cannot be created yet
-| Pipes | /pipes | Duplex pipes used for interactive channel, tunneling or downloading and uploading files | Pipes can be created and deleted
-| Tunnels | /tunnels| Tunnels are ports listening on the server, on connections they will create a pipe and a job for a handler to communicate with that pipe | Pipes can be created and deleted
+| Pipes | /pipes | Duplex pipes used for interactive channels, tunneling or downloading/uploading files | Pipes can be created and deleted
+| Tunnels | /tunnels| Tunnels are ports listening on the server, on connections they will create a pipe and a job for a handler to communicate with that pipe | Tunnels can be created and deleted
 | Logs| /logs | Logs for different modules/listeners to communicate with the client
 
 ### Additional Endpoints
