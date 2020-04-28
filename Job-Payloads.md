@@ -81,9 +81,8 @@ Payload:
   "options":{
     "file":"calc.bat", // The absolute or relative path where to download the file
     "filename":"calc.bat", // The original filename of the file, used if "file" is a directory
-    "file_id":"MYV7fuK6o4seL45Zb0IKlzKgD9WBbhSv", // The file ID
-    "length":20, // The size of the file (encoded as base64) in bytes
-    "chunkSize":2400000, // The size of the chunks
+    "pipe_id":"MYV7fuK6o4seL45Zb0IKlzKgD9WBbhSv", // The pipe to load the file from
+    "length":20, // The size of the file in bytes
     "path":"C:\\Temp" // The path where to execute the Download (if the file option is a relative path)
   }
 }
@@ -109,7 +108,7 @@ Payload:
   "type":"upload",
   "options":{
     "file":"calc.bat", // The absolute or relative path of the file to upload
-    "chunkSize":2400000, // The size of the chunks
+    "pipe_id":"MYV7fuK6o4seL45Zb0IKlzKgD9WBbhSv", // The pipe to upload the file to
     "path":"C:\\Temp" // The path where to execute the Download (if the file option is a relative path)
   }
 }
@@ -206,10 +205,9 @@ Payload:
 {
     type:"posh_in_mem", 
     options:{
-        file_id: "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB", // The ID of the powershell script to execute
-        length: "12345", 
-        chunkSize: file.chunkSize, 
-        command: run.options.command.value // A command to add at the end of the script
+        "pipe_id":"MYV7fuK6o4seL45Zb0IKlzKgD9WBbhSv", // The pipe to load the powershell file from
+        length: "12345", // The length of the powershell file
+        command: "Invoke-Kerberoast" // A command to add at the end of the script
     }
 }
 ```
@@ -233,9 +231,9 @@ Payload:
 {
     type:"posh_in_mem", 
     options:{
-        file_id: "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB", // The ID of the powershell script to execute
+        pipe_id: "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB", // The pipe to load the assembly file from
         length: "12345", 
-        chunkSize: file.chunkSize, 
+        filename: "SharpSploit.dll", // The name of the assembly
         class:  SharpSploit.Enumeration.Keylogger // The class to run
         method: StartKeylogger // The method to run
         arguments: [int]25 // Argumentlist in format: MyString,[bool]true,[int]21
