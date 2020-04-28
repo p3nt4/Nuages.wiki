@@ -5,7 +5,6 @@
 | /implant/register  | POST | Register the implant and obtain an implant ID |
 | /implant/heartbeat | POST  | Signal that the implant is still alive and obtain jobs|
 | /implant/jobresult | POST  | Submit the results of a completed job |
-| /implant/chunks | POST  | Obtain a file chunk for file downloads |
 | /implant/io | POST  | Communicate with channels/pipes |
 
 ### /implant/register
@@ -105,26 +104,6 @@ Request:
 Response:
 ```javascript
 {}
-```
-
-### /implant/chunks
-
-Request:
-```javascript
-{
-  "n": 0, // The number of the current chunk
-  "file_id": "cm7G6mSSP6CK8yCNtRxXB7H4QHoG3S7Q" // The file ID
-}
-```
-
-Response:
-```javascript
-{
-  "_id":"5cc08c37e921cc18c011d6f2", // The chunk ID (not used)
-  "files_id":"cm7G6mSSP6CK8yCNtRxXB7H4QHoG3S7Q", // The chunk ID (not used)
-  "n":0, //The number of the current chunk
-  "data":"BASE64" //The chunk data in base64 form
-}
 ```
 
 #### POST /implants/io
