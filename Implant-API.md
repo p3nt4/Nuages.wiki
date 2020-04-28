@@ -18,6 +18,7 @@ Request:
   "sourceIp": "", // The remote IP of the implant, this would need to be filled by the handler
   "os": "windows", // The OS of the implant
   "handler": "Direct", // The type of handler
+  "implantType": "SharpImplant", // The type of handler
   "connectionString": "http://127.0.0.1:3333", // The connection used by the implant
   "options": {}, // Additional optional fields
   "supportedPayloads": [ //The payloads supported by the implant
