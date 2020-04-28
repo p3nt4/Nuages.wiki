@@ -12,14 +12,13 @@ The following RESTful objects can be accessed using the API:
 | ------------- | ------------- |-----------|---|
 | Implants  | /implants | The implants managed by the Nuages instance | N/A
 | Jobs  | /jobs | The jobs assigned to implants | Jobs can be created but cannot be modified by the user
-| Files  | /fs/files | The GridFS files stored on the Nuages server | Files can be created but cannot be modified by the user, they must be removed through the /fs service
-| Chunks  | /fs/chunks | The GridFS chunks stored on the Nuages server | Chunks can be created and deleted by the user
+| Files  | /files | The GridFS files stored on the Nuages server | This API is a wrapper against the MongoDB GridFS objects created in the database. It should only be used for find/get/remove operations. Creating files is done through the usage of pipes
 | Modules  | /modules | The modules loaded by the server | Modules can be created but cannot be modified by the user
 | Module runs  | /modules/runs | Used to track a module run | Modules runs can be created but cannot be modified by the user
 | Handlers| /modules | The handlers loaded by the server | Handlers can be created and deleted
 | Listeners  | /listeners | The active handler instances | Listeners can be created but cannot be modified by the user
 | Users  | /users | The Nuages users | Multi user support will be added in the future, additional users cannot be created yet
-| Pipes | /pipes | Duplex pipes used for interactive channels or tunneling | Pipes can be created and deleted
+| Pipes | /pipes | Duplex pipes used for interactive channel, tunneling or downloading and uploading files | Pipes can be created and deleted
 | Tunnels | /tunnels| Tunnels are ports listening on the server, on connections they will create a pipe and a job for a handler to communicate with that pipe | Pipes can be created and deleted
 | Logs| /logs | Logs for different modules/listeners to communicate with the client
 
@@ -28,8 +27,6 @@ The following additional endpoint can be used:
 
 | Url | Method | Description
 | ------------- |-----------|---|
-| /fs | DELETE | Used to delete a file using the GridFS wrapper, it will delete every chunk related to the file
-| /fs | PATCH | Used to update a file object once all the chunks have been uploaded
 | /modules/load | POST | Used to load a module into the database
 | /handlers/load | POST | Used to load a handlers into the database
 | /listeners/startstop | POST | Used to stop or start listeners
@@ -92,25 +89,13 @@ Refer to the GridFS documentation for additional information
   "_id" : "RqNIUE93b9X6QynUezjpIwETArSDTyLW", // The file ID
   "metadata" : 
   { 
-    "path": "N/A", // The file path, for files uploaded by implants
-    "uploadedBy" : "user" The implant/user who uploaded the file
+    "path": "N/A", // The original file path, for files uploaded by implants
   }, 
   "length" : 20, // The file (encoded in base64) size in bytes
   "filename" : "calc.bat", // The file name
+  "uploadedBy" : "user" The implant/user who uploaded the file
   "chunkSize" : 2400000, // The chunk size
   "uploadDate" : 1556136458023 // The upload date
-}
-```
-
-#### Chunks
-Refer to the GridFS documentation for additional information
-
-```javascript
-{ 
-  "_id" : "5cc0c20a029fee19ef7724e3", // The file ID
-  "files_id" : "RqNIUE93b9X6QynUezjpIwETArSDTyLW", // The file the chunk is part of
-  "n" : 0,  // The chunk number
-  "data" : "VTNSaGNuUWdZMkZzWXk1bGVHVT0=" // The chunk data
 }
 ```
 
