@@ -106,7 +106,7 @@ Response:
 {}
 ```
 
-#### POST /implants/io
+#### POST /implant/io
 ```javascript
 {
   "in": "", // Data, base64 encoded
