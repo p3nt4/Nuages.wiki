@@ -134,7 +134,7 @@ Payload:
   "type":"cd",
   "options":{
     "dir":"Temp", // The absolute or relative path of the directory to CD into
-    "path":"C:\\" // The path where to execute the Download (if the dir option is a relative path)
+    "path":"C:\\" // The path where to execute the CD from (if the dir option is a relative path)
   }
 }
 ```
