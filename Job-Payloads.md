@@ -149,6 +149,30 @@ Jobresult:
   "jobId": "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB"
 }
 ```
+### Interactive
+
+Payload:
+```javascript
+{
+  "type":"socks",
+  "options":{
+    "pipe_id":"9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB", // The pipe the process needs to interact with
+    "filename": "cmd.exe", // The program to execute
+    "path": // The path to execute it from
+  }
+}
+```
+
+Jobresult:
+```javascript
+{
+  "n": 0,
+  "moreData": false,
+  "error": false,
+  "result": "Process Terminated!", 
+  "jobId": "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB"
+}
+```
 
 ### Socks
 
