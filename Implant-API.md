@@ -98,7 +98,6 @@ Request:
   "error": false, // If the job execution encountered an error
   "result": "", // The text result of the job, can be chunked if needed
   "jobId": "xqq5oU0lMOOTKAaMhro14FolxptVpAhY", // The Job ID
-  "data": "" // For upload jobs, the current file chunk in base64
 }
 ```
 
