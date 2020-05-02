@@ -14,11 +14,11 @@
   * [CD](#cd)
   * [Exit](#exit)
   * [Configure](#configure)
-- [Executing Intermediate Jobs](#executing-intermediate-jobs)
+- [Implementing Intermediate Jobs](#implementing-intermediate-jobs)
   * [Understanding Nuages Pipes](#understanding-nuages-pipes)
   * [Download](#download)
   * [Upload](#upload)
-- [Executing Complex Jobs](#executing-complex-jobs)
+- [Implementing Complex Jobs](#implementing-complex-jobs)
   * [Interactive](#interactive)
   * [TCP Forwarding](#tcp-forwarding)
   * [Socks](#socks)
@@ -320,7 +320,7 @@ def do_configure(self, job):
 ```
 ![CONFIG](https://user-images.githubusercontent.com/19682240/80868932-6f9a6480-8c6b-11ea-841a-362ff1ed4db2.png)
 
-## Executing Intermediate Jobs
+## Implementing Intermediate Jobs
 Now that we have the basics covered, we can continue with more complicated payloads, that are using unidirectional Nuages pipes.
 
 ### Understanding Nuages Pipes
@@ -417,7 +417,7 @@ def do_upload(self, job):
 Our Implant can now upload files:
 ![UPLOAD](https://user-images.githubusercontent.com/19682240/80869694-e46f9d80-8c6f-11ea-90db-ebf9fe49d951.png)
 
-## Executing Complex Jobs
+## Implementing Complex Jobs
 We have a basic implant, with code execution, upload and download. Let's move on to more interesting features!
 These final three payloads are using bidirectional Nuages Pipes.
 
