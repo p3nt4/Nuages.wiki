@@ -553,7 +553,7 @@ We need two final pipe method:
  - **pipe_write**: This method writes to the pipe without reading
 
 These method will help when implementing the socks handshakes as we can control the amount of data sent/received.
-```
+```Python
 def pipe_readbytes(self, pipe_id, bytesWanted):
     buffersize = int(self.config["buffersize"])
     refreshrate = float(self.config["refreshrate"]) / 1000
@@ -593,7 +593,7 @@ def pipe_write(self, pipe_id, data):
 ```
 Now we can implement the socks 4/5 protocols and apply the same logic as the TCP forwarding payload once the connection is established. I will truncate the function to only show the SOCKS4 implementation in the page, but the full function isbe available in the Implants directory of Nuages.
 
-```
+```Python
 def do_socks(self, job):
     refreshrate = float(self.config["refreshrate"]) / 1000
     buffersize = int(self.config["buffersize"])
@@ -634,8 +634,13 @@ def do_socks(self, job):
     s.settimeout(refreshrate)
     ## Truncated, the code is the same as for the TCP forwarding implant afterwards
 ```
-And our last payload is compelte!
+And our last payload is complete!
 ![SOCKS](https://user-images.githubusercontent.com/19682240/80871191-57c9dd00-8c79-11ea-87f9-a686353dd80c.png)
 
+
+## Conclusion
+We have completed the Implant with all the features we wanted. It took about 5/6 hours to write, which I think is pretty fast given all the features implemented. Of course this is not a weaponized implant but I think it's a good POC and a good introduction to Nuages development.
+
+The Full Implant can be found here: https://github.com/p3nt4/Nuages/blob/master/Implants/NuagesPythonImplant/NuagesPythonImplant.py
 
 
