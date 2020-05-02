@@ -489,5 +489,6 @@ def do_interactive(self, job):
         self.jobResult(job["_id"], "Process Exited!", False)
 ```
 I think the result is pretty cool:
-![Interactive](https://user-images.githubusercontent.com/19682240/80870312-a4121e80-8c73-11ea-865c-75f2a5b4c10a.png)
+![Interactive](https://user-images.githubusercontent.com/19682240/80870359-f18e8b80-8c73-11ea-9758-9f227ca6f3e2.png)
+
 
