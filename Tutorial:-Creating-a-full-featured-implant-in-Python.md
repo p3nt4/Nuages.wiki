@@ -31,7 +31,7 @@ It's been a year since I created Nuages and the project as come a really long wa
 The following tutorial will go through the process of building the implant using the Nuages API.
 
 ### Features
-The features I want to implement are:
+The features we will implement are:
  - Command execution
  - File Upload
  - File Download
