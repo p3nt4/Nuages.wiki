@@ -1,5 +1,6 @@
 ### Introduction
-It's been a year since I created Nuages and the project as come a really long way. I have been wanting to create a python Implant for linux/MacOS hosts for a while and I figured it would be a good way to demonstrate how easy it is to create a full featured implant using the Nuages API.
+It's been a year since I created Nuages and the project as come a really long way. I have been wanting to create a python Implant for linux/MacOS hosts for a while and I figured it would be a good way to demonstrate how easy it is to create a full featured implant using the Nuages API. 
+The following tutorial will go through the process of building the implant using the Nuages API.
 
 ### Features
 The features I want to implement are:
@@ -12,6 +13,7 @@ The features I want to implement are:
 
 ### Setting up the environment
 It take five minutes to get a Nuages Server running on a debian hosts with mongodb and node installed:
+
 ![Setup](https://user-images.githubusercontent.com/19682240/80866743-65be3480-8c5e-11ea-9cdf-c11c05f9792e.png)
 
 ### Choosing a Handler
