@@ -381,7 +381,7 @@ def do_upload(self, job):
 Our Implant can now upload files:
 ![UPLOAD](https://user-images.githubusercontent.com/19682240/80869694-e46f9d80-8c6f-11ea-90db-ebf9fe49d951.png)
 
-## Executing Intermediate Jobs
+## Executing Complex Jobs
 We have a basic implant, with code execution, upload and download. Let's move on to more interesting features!
 These final three payloads are using bidirectional Nuages Pipes.
 
@@ -488,3 +488,6 @@ def do_interactive(self, job):
         del queue
         self.jobResult(job["_id"], "Process Exited!", False)
 ```
+I think the result is pretty cool:
+![Interactive](https://user-images.githubusercontent.com/19682240/80870312-a4121e80-8c73-11ea-865c-75f2a5b4c10a.png)
+
