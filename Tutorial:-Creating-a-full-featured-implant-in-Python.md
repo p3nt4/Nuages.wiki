@@ -55,7 +55,7 @@ Let's start by running the handler:
 ### Talking to the Handler
 The handler's protocol is fairly simple and it should be possible to reuse a lot of its code given that it is written in Python. The rough details of the communication protocol can be found [here](https://github.com/p3nt4/Nuages/tree/master/Handlers/HTTP/HTTPAES256).
 
-This handler is accessible over HTTP post requests, we can start by writing a simple POST request using the python requests module, and then adding encryption using the AESCipher class from the Handler [code](https://github.com/p3nt4/Nuages/blob/master/Handlers/HTTP/HTTPAES256/HTTPAES256Handler.py).
+This handler is accessible over HTTP post requests, we can start by writing a simple POST request using the python requests module, and then adding encryption using the **AESCipher** class from the Handler [code](https://github.com/p3nt4/Nuages/blob/master/Handlers/HTTP/HTTPAES256/HTTPAES256Handler.py).
 
 ```python
 class NuagesConnector:
@@ -94,7 +94,7 @@ Now that our implant can talk to Nuages, we can get continue by implementing the
 We can find a brief description of the implant logic [here](https://github.com/p3nt4/Nuages/wiki/Creating-an-Implant), and the API documentation can be found [here](https://github.com/p3nt4/Nuages/wiki/Implant-API).
 
 ### Registering the Implant
-The first thing the implant must do is registering. Using the **register** API call, the Implant provides some information about itself to the server and receives an ID in exchange. We can create a _NuagesImplant _class and a _register_ method to obtain the id:
+The first thing the implant must do is registering. Using the **register** API call, the Implant provides some information about itself to the server and receives an ID in exchange. We can create a **NuagesImplant** class and a **register** method to obtain the id:
 
 ```python
 def __init__(self, nuages, config):
