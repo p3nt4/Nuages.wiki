@@ -26,7 +26,8 @@
 
 
 ## Introduction
-It's been a year since I created Nuages and the project as come a really long way. I have been wanting to create a python Implant for linux/MacOS hosts for a while and I figured it would be a good way to demonstrate how easy it is to create a full featured implant using the Nuages API. 
+It's been a year since I created Nuages and the project as come a really long way. I have been wanting to create a python Implant for linux/MacOS hosts for a while and I figured it would be a good way to demonstrate how easy it is to create a full-featured implant using the Nuages API. 
+
 The following tutorial will go through the process of building the implant using the Nuages API.
 
 ### Features
@@ -45,7 +46,7 @@ It take five minutes to get a Nuages Server running on a debian hosts with mongo
 ![Setup](https://user-images.githubusercontent.com/19682240/80866743-65be3480-8c5e-11ea-9cdf-c11c05f9792e.png)
 
 ### Choosing a Handler
-We need our implant to go through a handler, I am going to use the simple HTTPAES256 Python handler. 
+We need our implant to go through a handler. We are going to start with the simple HTTPAES256 Python handler. Nuages does abstraction of the Handler so we can add support for another one in the future and all the features will still work!
 
 Let's start by running the handler:
 
@@ -79,7 +80,7 @@ class NuagesConnector:
         # The result must be decrypted
         return self.aes.decrypt(r.content)
 
-nuages = NuagesConnector("http://192.168.49.133:8080","password")
+nuages = NuagesConnector("http://127.0.0.1:8080","password")
 response = nuages.POST("register","")
 print(response)
 ```
@@ -89,11 +90,11 @@ Perfect! We are talking to Nuages through the Handler:
 ![Connected](https://user-images.githubusercontent.com/19682240/80867692-876dea80-8c63-11ea-8920-774bd2048a1b.png)
 
 ## Implementing the Nuages API
-Now that we can talk to Nuages, we can get started by implementing the different API calls that the Implant must use.
+Now that our implant can talk to Nuages, we can get continue by implementing the different API calls that the Implant must use.
 We can find a brief description of the implant logic [here](https://github.com/p3nt4/Nuages/wiki/Creating-an-Implant), and the API documentation can be found [here](https://github.com/p3nt4/Nuages/wiki/Implant-API).
 
 ### Registering the Implant
-The first thing the implant must do is registering. Using the **register** API call, the Implant provides some information about itself to the server and receives an ID in exchange. We can create a NuagesImplant class and a register method to obtain the id:
+The first thing the implant must do is registering. Using the **register** API call, the Implant provides some information about itself to the server and receives an ID in exchange. We can create a _NuagesImplant _class and a _register_ method to obtain the id:
 
 ```python
 def __init__(self, nuages, config):
