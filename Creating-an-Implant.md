@@ -2,7 +2,7 @@
 Implants are the meat of Nuages and can be implemented in any form as long as they are equipped to talk to the API through a handler.
 Implants only need to implement four API calls, as described in the dedicated [Wiki Page](https://github.com/p3nt4/Nuages/wiki/Implant-API).
 
-A full tutorial about creating a Python implant can be found here [here](https://github.com/p3nt4/Nuages/wiki/Tutorial:-Creating-a-full-featured-implant-in-Python)
+A full tutorial about creating a Python implant can be found [here](https://github.com/p3nt4/Nuages/wiki/Tutorial:-Creating-a-full-featured-implant-in-Python)
 
 ### Main workflow
 The main workflow of an implant should be as follow:
