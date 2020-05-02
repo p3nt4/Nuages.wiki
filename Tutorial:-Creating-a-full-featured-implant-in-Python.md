@@ -1,3 +1,31 @@
+## Table of Content
+- [Table of Content](#table-of-content)
+- [Introduction](#introduction)
+  * [Features](#features)
+- [Communicating with the Nuages API](#communicating-with-the-nuages-api)
+  * [Setting up the environment](#setting-up-the-environment)
+  * [Choosing a Handler](#choosing-a-handler)
+  * [Talking to the Handler](#talking-to-the-handler)
+- [Implementing the Nuages API](#implementing-the-nuages-api)
+  * [Registering the Implant](#registering-the-implant)
+  * [Heartbeats](#heartbeats)
+  * [Job results](#job-results)
+- [Implementing Simple Jobs](#implementing-simple-jobs)
+  * [Command](#command)
+  * [CD](#cd)
+  * [Exit](#exit)
+  * [Configure](#configure)
+- [Executing Intermediate Jobs](#executing-intermediate-jobs)
+  * [Understanding Nuages Pipes](#understanding-nuages-pipes)
+  * [Download](#download)
+  * [Upload](#upload)
+- [Executing Complex Jobs](#executing-complex-jobs)
+  * [Interactive](#interactive)
+  * [TCP Forwarding](#tcp-forwarding)
+  * [Socks](#socks)
+- [Conclusion](#conclusion)
+
+
 ## Introduction
 It's been a year since I created Nuages and the project as come a really long way. I have been wanting to create a python Implant for linux/MacOS hosts for a while and I figured it would be a good way to demonstrate how easy it is to create a full featured implant using the Nuages API. 
 The following tutorial will go through the process of building the implant using the Nuages API.
