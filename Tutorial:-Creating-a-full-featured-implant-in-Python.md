@@ -1,5 +1,4 @@
 ## Table of Content
-- [Table of Content](#table-of-content)
 - [Introduction](#introduction)
   * [Features](#features)
 - [Communicating with the Nuages API](#communicating-with-the-nuages-api)
