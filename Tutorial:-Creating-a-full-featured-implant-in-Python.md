@@ -28,7 +28,7 @@
 ## Introduction
 It's been a year since I created Nuages and the project as come a really long way. I have been wanting to create a python Implant for linux/MacOS hosts for a while and I figured it would be a good way to demonstrate how easy it is to create a full-featured implant using the Nuages API. 
 
-The following tutorial will go through the process of building the implant using the Nuages API.
+The following tutorial will go through the process of building the implant in python using the Nuages API, and should be used as a guideline for people wanting to write their own implants in any language.
 
 ### Features
 The features we will implement are:
