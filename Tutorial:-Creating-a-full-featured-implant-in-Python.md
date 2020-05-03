@@ -277,7 +277,7 @@ def do_command(self, job):
     self.jobResult(job["_id"], result.decode("utf-8"), error)
 ```
 We can now execute commands on the implant:
-![WHOAMI](https://user-images.githubusercontent.com/19682240/80868646-08c87b80-8c6a-11ea-86f1-1e85b8f27b8f.png)
+![PING2](https://user-images.githubusercontent.com/19682240/80915550-fc532a00-8d20-11ea-9d02-c9f35f94b977.png)
 
 ### CD
 The cd payload is mostly used for convenience.
@@ -293,8 +293,7 @@ def do_cd(self, job):
     self.jobResult(job["_id"], os.getcwd(), False)
 ```
 As simple as it is, I think having this payload implemented make our lives a lot easier:
-![CD](https://user-images.githubusercontent.com/19682240/80868770-96a46680-8c6a-11ea-8a32-ecdf4d105929.png)
-
+![CD3](https://user-images.githubusercontent.com/19682240/80915530-d463c680-8d20-11ea-8426-6f05b1a368f9.png)
 
 ### Exit
 Another simple job used to kill the implant.
