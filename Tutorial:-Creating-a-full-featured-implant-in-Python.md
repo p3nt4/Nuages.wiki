@@ -277,7 +277,7 @@ def do_command(self, job):
     self.jobResult(job["_id"], result.decode("utf-8"), error)
 ```
 We can now execute commands on the implant:
-![PING2](https://user-images.githubusercontent.com/19682240/80915550-fc532a00-8d20-11ea-9d02-c9f35f94b977.png)
+![PING3](https://user-images.githubusercontent.com/19682240/80915593-5358ff00-8d21-11ea-92db-605e2540ae35.png)
 
 ### CD
 The cd payload is mostly used for convenience.
