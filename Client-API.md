@@ -20,7 +20,7 @@ The following RESTful objects can be accessed using the API:
 | Users  | /users | The Nuages users | Multi user support will be added in the future, additional users cannot be created yet
 | Pipes | /pipes | Duplex pipes used for interactive channels, tunneling or downloading/uploading files | Pipes can be created and deleted
 | Tunnels | /tunnels| Tunnels are ports listening on the server, on connections they will create a pipe and a job for a handler to communicate with that pipe | Tunnels can be created and deleted
-| Logs| /logs | Logs for different modules/listeners to communicate with the client
+| Logs| /logs | Logs for different modules/listeners to communicate with the client | Logs can only be read by clients
 
 ### Additional Endpoints
 The following additional endpoint can be used:
