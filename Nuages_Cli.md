@@ -51,9 +51,8 @@ Options:
 
 ## Examples
 ### Code Execution
-![REGISTERED](https://user-images.githubusercontent.com/19682240/80868645-08c87b80-8c6a-11ea-857c-d8a267e3282a.png)
-![WHOAMI](https://user-images.githubusercontent.com/19682240/80868646-08c87b80-8c6a-11ea-86f1-1e85b8f27b8f.png)
-![CD](https://user-images.githubusercontent.com/19682240/80868770-96a46680-8c6a-11ea-8a32-ecdf4d105929.png)
+![PING](https://user-images.githubusercontent.com/19682240/80915529-d3cb3000-8d20-11ea-9e60-a30a584f4176.png)
+![CD3](https://user-images.githubusercontent.com/19682240/80915530-d463c680-8d20-11ea-8426-6f05b1a368f9.png)
 ### Reconfiguration
 ![CONFIG](https://user-images.githubusercontent.com/19682240/80868932-6f9a6480-8c6b-11ea-841a-362ff1ed4db2.png)
 ### File Downloads
