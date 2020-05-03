@@ -48,3 +48,23 @@ Options:
   !exit|!quit                         Exit the program
   !help [command]                     Show help for a command
 ```
+
+## Examples
+### Code Execution
+![REGISTERED](https://user-images.githubusercontent.com/19682240/80868645-08c87b80-8c6a-11ea-857c-d8a267e3282a.png)
+![WHOAMI](https://user-images.githubusercontent.com/19682240/80868646-08c87b80-8c6a-11ea-86f1-1e85b8f27b8f.png)
+![CD](https://user-images.githubusercontent.com/19682240/80868770-96a46680-8c6a-11ea-8a32-ecdf4d105929.png)
+### Reconfiguration
+![CONFIG](https://user-images.githubusercontent.com/19682240/80868932-6f9a6480-8c6b-11ea-841a-362ff1ed4db2.png)
+### File Downloads
+![DOWNLOAD](https://user-images.githubusercontent.com/19682240/80869482-a9b93580-8c6e-11ea-9ace-f986cd505264.png)
+### File Uploads
+![UPLOAD](https://user-images.githubusercontent.com/19682240/80869694-e46f9d80-8c6f-11ea-90db-ebf9fe49d951.png)
+### Interactive Channels
+![Interactive](https://user-images.githubusercontent.com/19682240/80870359-f18e8b80-8c73-11ea-9758-9f227ca6f3e2.png)
+### TCP Forwarding
+![TCP](https://user-images.githubusercontent.com/19682240/80870680-12f07700-8c76-11ea-9700-f7ed969aae16.png)
+### Socks Proxying
+![SOCKS](https://user-images.githubusercontent.com/19682240/80871191-57c9dd00-8c79-11ea-87f9-a686353dd80c.png)
+
+
