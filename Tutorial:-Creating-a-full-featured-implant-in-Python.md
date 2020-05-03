@@ -115,7 +115,7 @@ def __init__(self, nuages, config):
         self.handler = "HTTPAES256"
         self.implantType = "Python"
         self.connectionString = self.nuages.connectionString
-        self.supportedPayloads = ["cd","command"]
+        self.supportedPayloads = ["cd", "command", "configure", "upload", "download", "interactive", "tcp_fwd", "socks"]
 
     def register(self):
         # The implant information is put into Json
