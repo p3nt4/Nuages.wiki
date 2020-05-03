@@ -10,13 +10,13 @@ The following RESTful objects can be accessed using the API:
 
 | Object  | Url | Description | Restrictions
 | ------------- | ------------- |-----------|---|
-| Implants  | /implants | The implants managed by the Nuages instance | N/A
+| Implants  | /implants | The implants managed by the Nuages instance | Implants can only be deleted
 | Jobs  | /jobs | The jobs assigned to implants | Jobs can be created but cannot be modified by the user
-| Files  | /files | The GridFS files stored on the Nuages server | This API is a wrapper against the MongoDB GridFS objects created in the database. It should only be used for find/get/remove operations. Creating files is done through the usage of pipes
+| Files  | /files | The GridFS files stored on the Nuages server | This API is a wrapper against the MongoDB GridFS objects created in the database. It should only be used for find/get/remove operations. Creating files is done through pipes
 | Modules  | /modules | The modules loaded by the server | Modules can be created but cannot be modified by the user
 | Module runs  | /modules/runs | Used to track a module run | Modules runs can be created but cannot be modified by the user
 | Handlers| /modules | The handlers loaded by the server | Handlers can be created and deleted
-| Listeners  | /listeners | The active handler instances | Listeners can be created but cannot be modified by the user
+| Listeners  | /listeners | The active handler instances | Listeners can be created and deleted
 | Users  | /users | The Nuages users | Multi user support will be added in the future, additional users cannot be created yet
 | Pipes | /pipes | Duplex pipes used for interactive channels, tunneling or downloading/uploading files | Pipes can be created and deleted
 | Tunnels | /tunnels| Tunnels are ports listening on the server, on connections they will create a pipe and a job for a handler to communicate with that pipe | Tunnels can be created and deleted
