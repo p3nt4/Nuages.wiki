@@ -90,7 +90,7 @@ Perfect! We are talking to Nuages through the Handler:
 ![Connected](https://user-images.githubusercontent.com/19682240/80867692-876dea80-8c63-11ea-8920-774bd2048a1b.png)
 
 ## Implementing the Nuages API
-Now that our implant can talk to Nuages, we can get continue by implementing the different API calls that the Implant must use.
+Now that our implant can talk to Nuages, we can get continue by implementing the different API calls that the Implant must use. There are only four API calls needed to perform all the different features: **register**, **heartbeat**, **jobresult** and **io**. We will only need the first three to get started.
 We can find a brief description of the implant logic [here](https://github.com/p3nt4/Nuages/wiki/Creating-an-Implant), and the API documentation can be found [here](https://github.com/p3nt4/Nuages/wiki/Implant-API).
 
 ### Registering the Implant
