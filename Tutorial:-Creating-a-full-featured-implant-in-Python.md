@@ -46,7 +46,7 @@ It take five minutes to get a Nuages Server running on a debian hosts with mongo
 ![Setup](https://user-images.githubusercontent.com/19682240/80866743-65be3480-8c5e-11ea-9cdf-c11c05f9792e.png)
 
 ### Choosing a Handler
-We need our implant to go through a handler. We are going to start with the simple HTTPAES256 Python handler. Nuages does abstraction of the Handler so we can add support for another one in the future and all the features will still work!
+We need our implant to go through a handler. We are going to start with the simple HTTPAES256 Python handler. Nuages does abstraction of the Handler so we can add support for more handlers in the future and all the features will still work!
 
 Let's start by running the handler:
 
