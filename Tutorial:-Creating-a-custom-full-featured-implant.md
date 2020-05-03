@@ -323,7 +323,7 @@ def do_configure(self, job):
 Now that we have the basics covered, we can continue with more complicated payloads, that are using unidirectional Nuages pipes.
 
 ### Understanding Nuages Pipes
-Nuages Pipes are virtual streams that implants and client can communicate with through the **io** endpoint of the Nuages API.
+Nuages Pipes are virtual streams that implants and clients can communicate with through the **io** endpoint of the Nuages API.
 
 Nuages Pipes can be read from and/or written to, and can be connected to any NodeJs Stream objects such as files, process input/output, TCP Sockets etc. 
 
