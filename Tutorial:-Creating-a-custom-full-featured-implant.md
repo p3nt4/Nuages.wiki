@@ -292,7 +292,7 @@ def do_cd(self, job):
     # The new directory is returned to the server
     self.jobResult(job["_id"], os.getcwd(), False)
 ```
-As simple as it is, I think having this payload implemented make our lives a lot easier:
+As simple as it is, I think having this payload implemented makes our lives a lot easier:
 ![CD3](https://user-images.githubusercontent.com/19682240/80915530-d463c680-8d20-11ea-8426-6f05b1a368f9.png)
 
 ### Exit
