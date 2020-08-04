@@ -192,7 +192,7 @@ Jobresult:
   "n": 0,
   "moreData": false,
   "error": false,
-  "result": "", // The new directory
+  "result": "Connection Closed",
   "jobId": "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB"
 }
 ```
@@ -217,7 +217,7 @@ Jobresult:
   "n": 0,
   "moreData": false,
   "error": false,
-  "result": "", // The new directory
+  "result": "Connection Closed",
   "jobId": "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB"
 }
 ```
@@ -244,7 +244,6 @@ Jobresult:
   "error": false,
   "result": "John-PC\r\n", // The stdout and stderr of the command
   "jobId": "hYSVr8AR240BQ86OcWQ8jGkgi2Ix2oBU",
-  "data": ""
 }
 ```
 
@@ -273,6 +272,5 @@ Jobresult:
   "error": false,
   "result": "John-PC\r\n", // The stdout and stderr of the command
   "jobId": "hYSVr8AR240BQ86OcWQ8jGkgi2Ix2oBU",
-  "data": ""
 }
 ```
