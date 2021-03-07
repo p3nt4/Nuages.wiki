@@ -6,6 +6,7 @@
 | /implant/heartbeat | POST  | Signal that the implant is still alive and obtain jobs|
 | /implant/jobresult | POST  | Submit the results of a completed job |
 | /implant/io | POST  | Communicate with channels/pipes |
+| /implant/io/:pipeId/:maxSize | POST  | Communicate with channels/pipes (Binary) |
 
 ### /implant/register
 
