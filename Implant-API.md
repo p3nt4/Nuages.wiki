@@ -124,4 +124,4 @@ Response:
 
 
 #### POST /implant/io/:pipeId/:maxSize
-This API call is the same as /implant/io, except the data is passed directly in binary format in the HTTP request body. Similarly, the response is passed in the body of the HTTP response. Avoiding json serialization enables much better performances.
+This API call is the same as /implant/io, except the data is passed directly in binary format in the HTTP request body. Similarly, the output is passed directly in the body of the HTTP response, in binary format. Avoiding json serialization and base64 encoding enables much better performances.
