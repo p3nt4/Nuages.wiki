@@ -23,8 +23,7 @@ Jobresult:
   "moreData": false,
   "error": false,
   "result": "John-PC\r\n", // The stdout and stderr of the command
-  "jobId": "hYSVr8AR240BQ86OcWQ8jGkgi2Ix2oBU",
-  "data": ""
+  "jobId": "hYSVr8AR240BQ86OcWQ8jGkgi2Ix2oBU"
 }
 ```
 
@@ -45,8 +44,7 @@ Jobresult:
   "moreData": false,
   "error": false,
   "result": "Bye Bye!", // A polite good bye message
-  "jobId": "hYSVr8AR240BQ86OcWQ8jGkgi2Ix2oBU",
-  "data": ""
+  "jobId": "hYSVr8AR240BQ86OcWQ8jGkgi2Ix2oBU"
 }
 ```
 ### Configure
@@ -68,8 +66,7 @@ Jobresult:
   "moreData": false,
   "error": false,
   "result": "{\"sleep\":\"5\",\"maxrequestsize\":\"50000\",\"id\":\"O4jRCnANBHj4StyFIbt7SYon3d797cDC\"}", // The new configuration of the implant (as a string)
-  "jobId": "IbaWXsw94KukCs9gmfjTq1Jj09SXQRdW",
-  "data": ""
+  "jobId": "IbaWXsw94KukCs9gmfjTq1Jj09SXQRdW"
 }
 ```
 ### Download
@@ -95,8 +92,7 @@ Jobresult:
   "moreData": false,
   "error": false,
   "result": "C:\\Temp\\calc.bat", // The path where the file was downloaded
-  "jobId": "MYV7fuK6o4seL45Zb0IKlzKgD9WBbhSv",
-  "data": ""
+  "jobId": "MYV7fuK6o4seL45Zb0IKlzKgD9WBbhSv"
 }
 ```
 
@@ -121,8 +117,7 @@ Jobresult:
   "moreData": false,
   "error": false,
   "result": "C:\\Temp\\calc.bat", // The path of the uploaded file
-  "jobId": "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB",
-  "data": "U3RhcnQgY2FsYy5leGU=" // The base64 content of the current chunk
+  "jobId": "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB"
 }
 ```
 
