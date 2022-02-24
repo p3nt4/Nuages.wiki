@@ -254,7 +254,7 @@ Payload:
         filename: "SharpSploit.dll", // The name of the assembly
         class:  "SharpSploit.Enumeration.Keylogger" // The class to run
         method: "StartKeylogger" // The method to run
-        arguments: [int]25 // Argumentlist in format: MyString,[bool]true,[int]21
+        arguments: "[int]25" // Argumentlist in format: MyString,[bool]true,[int]21
     }
 }
 ```
