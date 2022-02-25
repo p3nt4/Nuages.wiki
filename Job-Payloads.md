@@ -250,11 +250,11 @@ Payload:
     type:"posh_in_mem", 
     options:{
         pipe_id: "9EPJ5IJhvLZBi3pWeyfjtvlHE40YIyeB", // The pipe to load the assembly file from
-        length: "12345", 
-        filename: "SharpSploit.dll", // The name of the assembly
-        class:  "SharpSploit.Enumeration.Keylogger" // The class to run
-        method: "StartKeylogger" // The method to run
-        arguments: "[int]25" // Argumentlist in format: MyString,[bool]true,[int]21
+        "length": "12345", 
+        "filename": "SharpSploit.dll", // The name of the assembly
+        "class":  "SharpSploit.Enumeration.Keylogger" // The class to run
+        "method": "StartKeylogger" // The method to run
+        "arguments": "[int]25" // Argumentlist in format: MyString,[bool]true,[int]21
     }
 }
 ```
