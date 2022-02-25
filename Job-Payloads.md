@@ -255,7 +255,7 @@ Payload:
         "class":  "SharpSploit.Enumeration.Keylogger" // The class to run
         "method": "StartKeylogger" // The method to run
         "arguments": "[int]25" // Argumentlist in format: MyString,[bool]true,[int]21
-        "cache": "true" // Allow caching of assembly file
+        "cache": true // Allow caching of assembly file
     }
 }
 ```
