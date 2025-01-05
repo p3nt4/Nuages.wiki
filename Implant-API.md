@@ -107,7 +107,7 @@ Response:
 {}
 ```
 
-#### POST /implant/io
+### POST /implant/io
 ```javascript
 {
   "in": "", // Data, base64 encoded
@@ -123,5 +123,5 @@ Response:
 ```
 
 
-#### POST /implant/io/:pipeId/:maxSize
+### POST /implant/io/:pipeId/:maxSize
 This API call is the same as /implant/io, except the data is passed directly in binary format in the HTTP request body. Similarly, the output is passed directly in the body of the HTTP response, in binary format. Avoiding json serialization and base64 encoding enables much better performances.
