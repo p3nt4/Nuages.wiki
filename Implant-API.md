@@ -6,7 +6,7 @@
 | /implant/heartbeat | POST  | Signal that the implant is still alive and obtain jobs|
 | /implant/jobresult | POST  | Submit the results of a completed job |
 | /implant/io | POST  | Communicate with channels/pipes |
-| /implant/io/:pipeId/:maxSize | POST  | Communicate with channels/pipes (Binary) |
+| /implant/bin/:pipeId/[?max=MAX] | POST  | Communicate with channels/pipes (Binary) |
 
 ### /implant/register
 
@@ -123,5 +123,5 @@ Response:
 ```
 
 
-### POST /implant/io/:pipeId/:maxSize
+### POST /implant/bin/:pipeId/[?max=MAX]
 This API call is the same as /implant/io, except the data is passed directly in binary format in the HTTP request body. Similarly, the output is passed directly in the body of the HTTP response, in binary format. Avoiding json serialization and base64 encoding enables much better performances.
