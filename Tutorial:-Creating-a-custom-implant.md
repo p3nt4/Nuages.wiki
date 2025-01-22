@@ -190,7 +190,7 @@ def jobResult(self, job_id, result, error):
             'jobId': job_id,\
             'result': "",\
             'error': error})
-        self.nuages.POST("jobResult", data)
+        self.nuages.POST("jobresult", data)
         return
 
     # Let's chunk the result into pieces and submit them to the server
@@ -208,7 +208,7 @@ def jobResult(self, job_id, result, error):
             'result': result[i:i+buffersize],\
             'error': error})
         i += buffersize
-        self.nuages.POST("jobResult", data)
+        self.nuages.POST("jobresult", data)
     
 ```
 Now that we have our basic API calls implemented we can start implementing our first jobs!
